@@ -1,7 +1,6 @@
 FROM nginx:alpine
 
-# Copy only the static site content (avoid copying the Dockerfile into the served directory)
+# Static single-page site
 COPY index.html /usr/share/nginx/html/index.html
-COPY dup/ /usr/share/nginx/html/dup/
 
 EXPOSE 80
